@@ -6,25 +6,26 @@
     <style>
         body { background: #000; color: #0f0; font-family: monospace; padding: 20px; text-align: center; }
         .box { border: 1px solid #0f0; padding: 15px; margin-bottom: 15px; background: #050505; border-radius: 8px; }
-        audio { width: 100%; margin-top: 10px; filter: invert(1) hue-rotate(180deg); }
+        video, audio { width: 100%; margin-top: 10px; border: 1px solid #333; filter: hue-rotate(180deg) brightness(1.2); }
         .blink { animation: blinker 1.5s linear infinite; }
         @keyframes blinker { 50% { opacity: 0; } }
+        h2 { font-size: 1em; color: #fff; margin-top: 20px; }
     </style>
 </head>
 <body>
     <div class="box">
-        <h1 class="blink">🛰️ ASTRONEXUS MONITOR</h1>
+        <h1 class="blink">🛰️ ASTRONEXUS VISUAL MONITOR</h1>
         
-        <div style="border-bottom: 1px dashed #0f0; padding: 10px;">
-            <p>🔥 SNIPPET (30s Preview)</p>
+        <h2>📺 WAVEFORM PREVIEW (Video)</h2>
+        <video controls>
+            <source src="assets/MASTER_VIDEO/WAVE_VIXEN_PREVIEW.mp4" type="video/mp4">
+        </video>
+
+        <div style="margin-top:20px; border-top: 1px dashed #0f0; padding-top: 10px;">
+            <h2>🔥 AUDIO SNIPPET (30s)</h2>
             <audio controls><source src="assets/BEATS_TRAP/SNIPPET_VIXEN.mp3" type="audio/mpeg"></audio>
         </div>
-
-        <div style="padding: 10px;">
-            <p>🎵 FULL TRACK: VIXEN Core</p>
-            <audio controls><source src="assets/BEATS_TRAP/pista_vixen_extraida.mp3" type="audio/mpeg"></audio>
-        </div>
     </div>
-    <a href="assets/MASTER_VIDEO/" style="color:#fff; font-size:0.7em;">ACCEDER A MASTER VIDEOS</a>
+    <p style="font-size:0.7em;">ADMIN_ViNX | ESTADO: RENDERIZADO COMPLETADO</p>
 </body>
 </html>
