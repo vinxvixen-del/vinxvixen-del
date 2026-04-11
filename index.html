@@ -2,24 +2,35 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>ViNX ASTRONEXUS - Dashboard</title>
+    <title>ViNX STUDIO - Audio Monitor</title>
     <style>
-        body { background: #000; color: #0f0; font-family: monospace; padding: 20px; }
-        .box { border: 1px dashed #0f0; padding: 15px; margin-bottom: 20px; }
-        a { color: #fff; text-decoration: none; display: block; margin: 5px 0; }
+        body { background: #000; color: #0f0; font-family: monospace; padding: 20px; text-align: center; }
+        .box { border: 1px solid #0f0; padding: 20px; margin-bottom: 20px; background: #050505; border-radius: 10px; box-shadow: 0 0 15px #0f0; }
+        h1 { font-size: 1.2em; border-bottom: 1px solid #0f0; padding-bottom: 10px; }
+        audio { width: 100%; margin-top: 15px; filter: invert(100%) hue-rotate(180deg) brightness(1.5); }
+        a { color: #fff; text-decoration: none; display: block; margin-top: 10px; font-size: 0.8em; }
         a:hover { background: #0f0; color: #000; }
-        .header { text-align: center; color: #0f0; font-weight: bold; }
+        .blink { animation: blinker 1.5s linear infinite; }
+        @keyframes blinker { 50% { opacity: 0; } }
     </style>
 </head>
 <body>
-    <div class="header">🛰️ VIＮMIX STUDIO - CONTROL CENTER</div>
     <div class="box">
-        <h3>🎬 MASTER VIDEO</h3>
-        <a href="assets/MASTER_VIDEO/">Ver clips de producción</a>
+        <h1 class="blink">🛰️ VINMIX STUDIO MONITOR</h1>
+        <p>MODO: PRODUCCIÓN ACTIVA</p>
+        
+        <div style="border-top: 1px dashed #0f0; margin-top: 10px; padding-top: 10px;">
+            <p>🎹 Pista: pista_vixen_extraida.mp3</p>
+            <audio controls>
+                <source src="assets/BEATS_TRAP/pista_vixen_extraida.mp3" type="audio/mpeg">
+                Incompatible.
+            </audio>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <a href="assets/MASTER_VIDEO/">📂 EXPLORAR VIDEOS</a>
+        </div>
     </div>
-    <div class="box">
-        <h3>🎹 AUDIO & BEATS</h3>
-        <a href="assets/BEATS_TRAP/">Escuchar pistas extraídas</a>
-    </div>
+    <p style="font-size: 0.7em;">ADMIN_ViNX | ASTRONEXUS GLOBAL</p>
 </body>
 </html>
